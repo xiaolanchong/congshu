@@ -1,4 +1,18 @@
 # Learning language<TAB>source language
+@Basic
+this man 	ta moški
+this word 	ta beseda
+this text 	to besedilo
+that man 	tisti moški
+that word 	tista beseda
+that text 	tisto besedilo
+these men 	ti moški
+these words 	te besede
+these texts 	ta besedila
+those men 	tisti moški
+those words 	tiste besede
+those texts 	tista besedila
+
 @Assimil-like set
 Živjo!	Hi!
 Ti si novi sodelavec? 	Are you a new colleague? 
@@ -908,6 +922,16 @@ me zeza	It's messing with me
 nenajavlena kontrolka  unannounced test/inspection
 Nikakor se nisem mogel spomniti xxx 	I simply couldn't remember xxx
 Podrobnosti 	details
+delal prevale naprej in nazaj 	делал кувырки вперёд и назад
+(kadar) se mi je zahotelo 	when I wanted 
+na moč 	весьма, чрезвычайно, очень, сильно.
+Pomolil mi je papir pod nos 	Он подсунул мне бумагу под нос.
+kar ga spravi v težave 	что доставляет ему неприятности
+ker mi povzročajo vetrove 	потому что они вызывают у меня газообразование
+Ko sta se mama in oče raznežila 	Когда мама и папа растрогались / расчувствовались
+Zakaj si tako slabe volje? 	Почему ты в таком плохом настроении?
+Nisem nadoknadil spanca 	Я не восполнил недостаток сна
+
 
 @Trezor series
 varnostnica deluje presebno ampak zmedeno 	female safeguard distinctive but confused
@@ -1073,7 +1097,36 @@ omamljena 	drugged / dazed / intoxicated
 koga briga mulec 	Who cares about the kid?
 stolpnica nasproti banke 	высотное здание напротив банка
 zamujaš 	you are late
-
+zanašati na ekipo 	rely on the team
+dostavnemu kombiju 	delivery van
+zafrknil sem 	I fucked up
+ne bom tvegal 	I won't risk
+se jih znebi 	get rid of them
+vse tvoji posli 	all your business
+a tekmo si gledel 	did you see the match
+je bil revež doma cel dan 	the poor fellow was at home all day
+se v krpe zavijem 	I wrap in the rags
+da si pustil da te ima Vid za svojega fotra 	that you let Vid consider you his dad
+v bistvu	basically
+bom dal na zvočnik	I'll put you on the speaker
+razstresenih po svetu	scattered around the world
+dva sta evidentirana v Sloveniji 	Two are recorded in Slovenia.
+prepozni smo bili 	we were too late
+v neki hali  	in some hall
+ta politična golazen 	political scum
+zaključujemo preiskava 	Мы завершаем расследование.
+storilec 	criminal
+zraven dokumentov 	рядом с документами
+osrednji del 	central part
+nasprotniki projekta opozarjajo 	Opponents of the project point out
+podpornik napredka 	сторонник прогресса
+naključje 	coincidence
+ne morem zagotoviti 	I cannot guarantee
+sodelovalo na razpisu 	participated in the call for tenders
+a se hecate 	Вы шутите?
+uživaj 	enjoy
+po doslej znanih podatkov 	according to information known so far
+prej ali slej 	sooner or later
 
 
 @Wiki
@@ -1255,3 +1308,11 @@ med odmorom 	during the break
 imeli nezgodo 	had an accident
 čedni 	they handsome
 me nasmeji 	makes me smile
+
+@Radio
+prijaznost, zabavo, odgovornost 	kindness, fun, responsibility
+pripravi do kihanja 	induces sneezing
+sprejemljivo 	acceptable
+podružnica tujega podjetja 	branch of a foreign company
+je sonca za vzorec 	Сегодня солнца совсем мало.
+podelitev diplome 	вручение одного диплома
